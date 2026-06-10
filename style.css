@@ -1,0 +1,95 @@
+h1{
+    text-align: center;
+    margin-top: 5%;
+    color: rgb(12, 81, 11);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#div1{
+    text-align: center;
+    font-size:x-large;
+}
+p{
+    color:rgb(157, 0, 115) ;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#btn_check{
+    font-size: larger;
+    margin-left: 20px;
+    border-radius: 0%;
+    border:0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: ffffff;
+    background-color: rgb(21, 140, 19);
+}
+#btn_check:hover{
+    background-color: rgb(12, 81, 11);
+}
+#btn_start{
+    font-size: larger;
+    margin-left: 20px;
+    border-radius: 0%;
+    border:0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: ffffff;
+    background-color: rgb(255, 10, 182);
+}
+#btn_start:hover{
+    background-color: rgb(157, 0, 115);
+}
+#guess{
+    font-size: larger;
+}
+@media(max-width: 1024px){
+    #div1{
+        flex-wrap:wrap;
+    }
+    #btn_check{
+        padding: 4px;
+        font-size:30px;
+        width:90%;
+        margin-top:13px;
+        border-radius: 0%;
+        border: 0;
+    }
+    #btn_start{
+        padding: 4px;
+        font-size:30px;
+        width:90%;
+        margin-top:13px;
+        border-radius: 0%;
+        border: 0;
+    }
+    p{
+        font-size: 30px;
+    }
+    #guess{
+        width:90%;
+        margin-top:13px;
+    }
+}
+@media(max-width:750px){
+    #btn_check{
+        padding: 9px;
+        font-size:17px;
+        width:30%;
+        margin-top:13px;
+        border-radius: 0%;
+        border: 0;
+    }
+    #btn_start{
+        padding: 9px;
+        font-size:17px;
+        width:30%;
+        margin-top:13px;
+        border-radius: 0%;
+        border: 0;
+    }
+    p{
+        font-size: 25px;
+    }
+    #guess{
+        font-size:30px;
+        width:70%;
+        margin-top:13px;
+    }
+}
